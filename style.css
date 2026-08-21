@@ -123,7 +123,93 @@ section p {
   font-size: 1.25rem;
 }
 
-section:nth-child(3){
+.projects-section {
+  background-color: var(--color-3);
+}
+
+.projects-page {
+  background-color: var(--color-3);
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+  margin-top: 3em;
+  text-align: left;
+}
+
+.project-list .project-card {
+  display: flex;
+  align-items: stretch;
+}
+
+.project-list .project-card img {
+  flex: 0 0 16em;
+  height: auto;
+}
+
+@media(max-width: 640px) {
+  .project-list .project-card {
+    display: block;
+  }
+
+  .project-list .project-card img {
+    width: 100%;
+    height: 13em;
+  }
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5em;
+  margin-top: 3em;
+  text-align: left;
+}
+
+.project-card {
+  overflow: hidden;
+  color: var(--text-color);
+  background-color: var(--base-color);
+  border-radius: .75em;
+  text-decoration: none;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+  transform: translateY(-.35em);
+  box-shadow: 0 .75em 1.5em rgba(0, 0, 0, .12);
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: 13em;
+  object-fit: cover;
+}
+
+.project-card:first-child img {
+  padding: 1.5em;
+  object-fit: contain;
+  background-color: var(--color-2);
+}
+
+.project-card-content {
+  padding: 1.25em;
+}
+
+.project-card h3 {
+  font-size: 1.25rem;
+}
+
+.project-card p {
+  margin-top: .5em;
+  font-size: 1rem;
+}
+
+#my-work {
   background-color: var(--color-3);
 }
 
@@ -134,7 +220,7 @@ section:nth-child(3){
   width: 100%;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: 1fr 1fr;
-  grid-template-areas: 
+  grid-template-areas:
   "img-1 img-1 img-2 img-3"
   "img-1 img-1 img-4 img-5";
   gap: 1em;
@@ -186,7 +272,7 @@ footer a:hover {
   header {
     text-align: center;
   }
-  
+
   header .text-container {
     padding-top: 0;
   }
@@ -214,6 +300,11 @@ footer a:hover {
   .grid-container {
     display: flex;
     flex-direction: column;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    margin-top: 2em;
   }
 
   .text-container p {
