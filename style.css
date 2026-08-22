@@ -32,30 +32,51 @@ h1, h2, h3 {
 }
 
 nav {
-  margin: 1em auto 3em auto;
+  margin: 1em auto 1em auto;
   width: min(1000px, 100%);
 }
 
-nav ul {
+.site-nav {
   display: flex;
   align-items: center;
   list-style-type: none;
   gap: 2em;
-}
-
-nav li:first-child {
-  font-family: Merriweather, Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-weight: bold;
-  margin-right: auto;
+  flex-wrap: wrap;
 }
 
 nav a {
-  text-decoration: none;
   color: var(--text-color);
+  text-decoration: none;
 }
 
-nav a:hover {
+nav .nav-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2em;
+  height: 2em;
+}
+
+nav .nav-icon img {
+  display: block;
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+nav .nav-icon:hover,
+nav .nav-icon:focus-visible {
+  opacity: .65;
+}
+
+nav a:not(.nav-icon):hover {
   text-decoration: underline;
+}
+
+nav li:nth-child(2) {
+  margin-left: auto;
 }
 
 header, section {
@@ -81,6 +102,13 @@ header img {
   object-position: bottom;
 }
 
+.presentation img{
+  max-width: 100%;
+  border-radius: 1em;
+  object-fit: cover;
+  object-position: bottom;
+
+}
 .text-container{
   flex: 0 1 34em;
 }
@@ -233,6 +261,13 @@ section p {
   transition: 100ms ease;
 }
 
+.project-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1em;
+  transition: 100ms ease;
+}
 .grid-container img:hover {
   scale: 1.05;
 }
@@ -279,13 +314,9 @@ footer a:hover {
 }
 
 @media(max-width: 640px) {
-  nav li {
-    display: none;
-  }
-
-  nav li:first-child,
-  nav li:last-child {
-    display: block;
+  .site-nav {
+    justify-content: center;
+    gap: 1em;
   }
 
   header {
