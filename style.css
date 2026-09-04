@@ -278,12 +278,52 @@ details {
   border-radius: 1em;
 }
 
+.project-content img{
+  max-width: 100%;
+  border-radius: 1em;
+  object-fit: cover;
+  object-position: bottom;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 1em;
+  margin-top: 2em;
+}
+
+.project-gallery .project-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+}
+
+.project-gallery .project-image {
+  width: 100%;
+  max-width: 18em;
+  height: 12em !important;
+  margin: 0 auto;
+  border-radius: .75em;
+  object-fit: contain;
+  object-position: center;
+}
+
 details summary {
   padding: 1em;
   font-size: 1.7rem;
   font-family: Merriweather, Poppins, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+.project-main-image-section img {
+  display: block;
+  margin: 1em auto;
+  max-width: 100%;
+  height: auto;
+
+}
 details p {
   padding: 0 2em 2em 2em;
 }
@@ -336,6 +376,10 @@ footer a:hover {
   .projects-grid {
     grid-template-columns: 1fr;
     margin-top: 2em;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
   }
 
   .text-container p {
