@@ -1,0 +1,487 @@
+/* Additions to the Miniport stylesheet (main.css) for a multi-page site. */
+
+/* Navigation and scrolling */
+
+	html {
+		scroll-padding-top: 3.5em;
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		html {
+			scroll-behavior: smooth;
+		}
+	}
+
+	.skip-link {
+		position: absolute;
+		left: -999px;
+		top: 0;
+		z-index: 20000;
+		background: #282828;
+		color: #fff;
+		padding: 0.5em 1em;
+	}
+
+		.skip-link:focus {
+			left: 0;
+		}
+
+	#nav a[aria-current="page"] {
+		background: #484848;
+	}
+
+	#nav li {
+		margin: 0 0.1em;
+	}
+
+/* Keyboard focus */
+
+	a:focus-visible,
+	.button:focus-visible,
+	ul.social li a:focus-visible {
+		outline: 3px solid #43B3E0;
+		outline-offset: 3px;
+	}
+
+	#nav a:focus-visible {
+		outline: 3px solid #fff;
+		outline-offset: -4px;
+	}
+
+	.wrapper.style4 a:focus-visible {
+		outline-color: #fff;
+	}
+
+/* Profile */
+
+	#top .image img {
+		aspect-ratio: 1 / 1;
+		height: 100%;
+		object-fit: cover;
+		object-position: 50% 20%;
+	}
+
+	.hero-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1em;
+		margin-top: 2em;
+	}
+
+/* Cards (projects) */
+
+	.row.cards > div {
+		display: flex;
+	}
+
+	.row.cards .box {
+		width: 100%;
+	}
+
+	.box.style2 .image img {
+		aspect-ratio: 4 / 3;
+		object-fit: cover;
+	}
+
+	.box.style2 p {
+		margin-bottom: 0.75em;
+	}
+
+/* Status and tags */
+
+	.status,
+	ul.pills li {
+		display: inline-block;
+		font-size: 0.75em;
+		font-weight: 600;
+		line-height: 1;
+		padding: 0.45em 0.9em;
+		border-radius: 1em;
+		text-shadow: none;
+	}
+
+	.status,
+	ul.pills li.status {
+		background: #e4e4e4;
+		color: #444;
+	}
+
+	.status.in-progress,
+	ul.pills li.status.in-progress {
+		background: #dff3fb;
+		color: #17607f;
+	}
+
+	ul.pills {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5em;
+		list-style: none;
+		margin: 1.5em 0 0 0;
+		padding: 0;
+	}
+
+		ul.pills li {
+			padding-left: 0.9em;
+		}
+
+		ul.pills li.tag {
+			box-shadow: inset 0 0 0 1px #bbb;
+			color: #666;
+		}
+
+		ul.pills li.date {
+			padding-left: 0;
+			padding-right: 0.25em;
+			font-weight: 400;
+			color: #666;
+		}
+
+/* Inner pages */
+
+	.container.narrow {
+		width: 46em;
+	}
+
+	.wrapper.page-head,
+	.wrapper.page-body,
+	.wrapper.page-list,
+	.wrapper.page-foot {
+		text-align: left;
+	}
+
+	.wrapper.page-head {
+		padding: 6em 0 4em 0;
+	}
+
+		.wrapper.page-head header {
+			margin: 0;
+		}
+
+		.wrapper.page-head h1 {
+			margin-bottom: 0.4em;
+		}
+
+	.wrapper.page-body {
+		padding: 5em 0;
+	}
+
+	.wrapper.page-list {
+		padding: 5em 0 6em 0;
+	}
+
+	.wrapper.page-foot {
+		padding: 3em 0;
+	}
+
+	.lead {
+		font-size: 1.25em;
+		line-height: 1.7em;
+	}
+
+	.crumb {
+		margin: 0 0 1em 0;
+	}
+
+	.empty {
+		text-align: center;
+	}
+
+/* Text content */
+
+	.prose h2 {
+		margin-top: 2em;
+	}
+
+	.prose h2:first-child,
+	.prose > :first-child {
+		margin-top: 0;
+	}
+
+	.prose h3 {
+		margin-top: 1.75em;
+	}
+
+	.prose p,
+	.prose ul,
+	.prose ol,
+	.prose pre,
+	.prose table {
+		margin-bottom: 1.5em;
+	}
+
+	.prose ul {
+		list-style: disc;
+		padding-left: 1.5em;
+	}
+
+	.prose ol {
+		list-style: decimal;
+		padding-left: 1.5em;
+	}
+
+	.prose li {
+		padding-left: 0.25em;
+	}
+
+	.prose img {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		margin: 2em 0;
+		box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+	}
+
+	.prose code {
+		font-family: Menlo, Consolas, monospace;
+		font-size: 0.9em;
+		background: #eee;
+		padding: 0.1em 0.35em;
+		border-radius: 4px;
+	}
+
+	.prose pre {
+		background: #303030;
+		color: #ddd;
+		padding: 1.25em 1.5em;
+		overflow-x: auto;
+		line-height: 1.6;
+	}
+
+		.prose pre code {
+			background: none;
+			color: inherit;
+			padding: 0;
+		}
+
+	.prose table {
+		border-collapse: collapse;
+		width: 100%;
+	}
+
+		.prose th,
+		.prose td {
+			border-bottom: 1px solid #ddd;
+			padding: 0.5em 0.75em;
+			text-align: left;
+		}
+
+/* Project page: video and gallery */
+
+	.video {
+		position: relative;
+		aspect-ratio: 16 / 9;
+		margin-bottom: 3em;
+		background: #222;
+		box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+	}
+
+		.video iframe {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			border: 0;
+		}
+
+	.gallery {
+		column-count: 2;
+		column-gap: 1.5em;
+		margin-top: 3em;
+	}
+
+		.gallery figure {
+			break-inside: avoid;
+			margin: 0 0 1.5em 0;
+			background: #fff;
+			box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15), 0 2px 3px rgba(0, 0, 0, 0.1);
+		}
+
+		.gallery img {
+			display: block;
+			width: 100%;
+			height: auto;
+		}
+
+		.gallery figcaption {
+			font-size: 0.85em;
+			line-height: 1.5;
+			padding: 0.75em 1em 0.9em 1em;
+		}
+
+/* Previous / next */
+
+	.pager {
+		display: grid;
+		grid-template-columns: 1fr auto 1fr;
+		align-items: center;
+		gap: 1.5em;
+	}
+
+		.pager a {
+			font-weight: 600;
+			text-decoration: none;
+		}
+
+		.pager a span {
+			display: block;
+			font-size: 0.8em;
+			font-weight: 400;
+			color: #777;
+			line-height: 1.4;
+		}
+
+		.pager .prev {
+			grid-column: 1;
+			justify-self: start;
+		}
+
+		.pager .all {
+			grid-column: 2;
+		}
+
+		.pager .next {
+			grid-column: 3;
+			justify-self: end;
+			text-align: right;
+		}
+
+/* Writings list */
+
+	.box.entry {
+		text-align: left;
+		margin-bottom: 2em;
+	}
+
+		.box.entry h3 {
+			margin-bottom: 0;
+		}
+
+		.box.entry ul.pills {
+			margin: 0.75em 0 1em 0;
+		}
+
+		.box.entry p {
+			margin-bottom: 0;
+		}
+
+/* Contact */
+
+	ul.social li a.fa-envelope {
+		background-color: #EA8A95;
+	}
+
+	#contact .button {
+		margin-bottom: 1em;
+	}
+
+/* Small screens */
+
+	@media screen and (max-width: 980px) {
+
+		.wrapper.page-head {
+			padding: 4em 0 3em 0;
+		}
+
+		.wrapper.page-body {
+			padding: 3em 0;
+		}
+
+		.wrapper.page-list {
+			padding: 3em 0 4em 0;
+		}
+
+	}
+
+	@media screen and (max-width: 736px) {
+
+		.gallery {
+			column-count: 1;
+		}
+
+		.container.narrow {
+			width: 100%;
+		}
+
+		#nav a {
+			padding: 0 0.75em;
+		}
+
+		.pager {
+			grid-template-columns: 1fr;
+			justify-items: start;
+		}
+
+			.pager .prev,
+			.pager .all,
+			.pager .next {
+				grid-column: 1;
+				justify-self: start;
+				text-align: left;
+			}
+
+			.pager .all {
+				order: 3;
+			}
+
+	}
+
+/* Fixes for the multi-page layout and readability */
+
+	/* Miniport expects its sections directly inside <body>; ours are inside <main>. */
+	main > article,
+	main > section {
+		margin-bottom: 0;
+	}
+
+	/* Miniport gives every <footer> a top margin; the contact section is a footer. */
+	#contact {
+		margin: 0;
+	}
+
+	/* Slightly darker body text than the original template, for easier reading. */
+	body, input, textarea, select {
+		color: #666;
+	}
+
+	.prose,
+	.prose p,
+	.prose li {
+		color: #555;
+		font-weight: 400;
+	}
+
+	.empty {
+		color: #666;
+		font-size: 1.1em;
+	}
+
+	/* Contact section: lighter text and icons on the dark background. */
+	.wrapper.style4 {
+		color: #bdbdbd;
+	}
+
+	.wrapper.style4 ul.social li a:before {
+		color: #e6e6e6 !important;
+		text-shadow: none;
+	}
+
+	ul.social li a.fa-linkedin-in {
+		background-color: #0a66c2;
+	}
+
+	ul.social li a.fa-github {
+		background-color: #6e5494;
+	}
+
+	ul.social li a.fa-envelope {
+		background-color: #c9556a;
+	}
+
+	#copyright {
+		color: #a8a8a8;
+	}
+
+		#copyright a {
+			color: #cfcfcf;
+		}

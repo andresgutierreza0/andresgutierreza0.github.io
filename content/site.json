@@ -1,0 +1,34 @@
+{
+  "name": "Andrés Gutiérrez",
+  "short_name": "Andrés",
+  "tagline": "Mechatronics engineer",
+  "email": "andresgutierreza0@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/andresgutierreza0/",
+  "github": "https://github.com/andresgutierreza0",
+  "description": "Mechatronics engineer with a passion for industrial automation and robotics. Projects and writings by Andrés Gutiérrez.",
+  "photo": "assets/images/andres.jpg",
+  "photo_alt": "Portrait of Andrés Gutiérrez",
+  "hero_title": "Hi. I'm <strong>Andrés Gutiérrez</strong>.",
+  "hero_text": "I'm a <strong>mechatronics engineer</strong> and <strong>fitness enthusiast</strong> with a passion for industrial automation and robotics. I recently finished my studies in electromechanical engineering and I'm excited to start my career in this field.",
+  "skills_title": "Here's what I work with.",
+  "skills_text": "Mechatronics, industrial automation, robotics and more.",
+  "skills": [
+    {
+      "icon": "solid fa-drafting-compass",
+      "title": "Mechanical design",
+      "text": "Mechanical design, CAD modelling, bill of materials management and manufacturing technology."
+    },
+    {
+      "icon": "solid fa-robot",
+      "title": "Robotics & automation",
+      "text": "Robots and control systems that combine mechanics, electronics and software into one working machine."
+    },
+    {
+      "icon": "solid fa-microchip",
+      "title": "Embedded systems",
+      "text": "Electronics and firmware for sensors, motors and controllers, built on off-the-shelf components."
+    }
+  ],
+  "contact_title": "Get in touch.",
+  "contact_text": "Working on robotics, automation or mechatronics? Send me an email or find me on LinkedIn."
+}

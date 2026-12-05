@@ -1,0 +1,49 @@
+			<!-- Profile -->
+				<article id="top" class="wrapper style1">
+					<div class="container">
+						<div class="row">
+							<div class="col-4 col-5-large col-12-medium">
+								<span class="image fit"><img src="{{ root }}{{ photo }}" alt="{{ photo_alt }}" /></span>
+							</div>
+							<div class="col-8 col-7-large col-12-medium">
+								<header>
+									<h1>{{ hero_title }}</h1>
+								</header>
+								<p>{{ hero_text }}</p>
+								<div class="hero-actions">
+									<a href="{{ root }}projects/" class="button large">See my projects</a>
+									<a href="#contact" class="button large alt">Get in touch</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</article>
+
+			<!-- What I do -->
+				<article id="work" class="wrapper style2">
+					<div class="container">
+						<header>
+							<h2>{{ skills_title }}</h2>
+							<p>{{ skills_text }}</p>
+						</header>
+						<div class="row aln-center cards">
+{{ skills }}
+						</div>
+					</div>
+				</article>
+
+			<!-- Recent projects -->
+				<article id="portfolio" class="wrapper style3">
+					<div class="container">
+						<header>
+							<h2>Recent projects</h2>
+							<p>Robotics, automation and engineering work I've built.</p>
+						</header>
+						<div class="row aln-center cards">
+{{ cards }}
+						</div>
+						<footer>
+							<a href="{{ root }}projects/" class="button large">See all projects</a>
+						</footer>
+					</div>
+				</article>
